@@ -1,0 +1,10 @@
+{
+  "name": "হাঁড়ি ভাঙা উৎসব",
+  "short_name": "হাঁড়ি ভাঙা",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#12332c",
+  "theme_color": "#12332c",
+  "lang": "bn"
+}
